@@ -1,0 +1,2 @@
+game
+-DCMAKE_BUILD_TYPE=RelWithDebInfo -DCATKIN_DEVEL_PREFIX=/home/myh/ros_project/game/devel -DCMAKE_INSTALL_PREFIX=/home/myh/ros_project/game/install -G Unix Makefiles

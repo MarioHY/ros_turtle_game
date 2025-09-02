@@ -1,0 +1,10 @@
+<launch>
+    <rosparam file="$(find game)/config/params.yaml" command="load"/>
+    <node pkg="turtlesim" type="turtlesim_node" name="node" output="screen"/>
+        <param name="width" value="500"/>
+        <param name="height" value="500"/>
+    <node pkg="game" type="keyborad" name="key" output="screen"/>
+    <node pkg="game" type="charater_move" name="charater_move" output="screen"/>
+    <node pkg="game" type="enemy_move" name="enemy_move"/>
+    
+</launch>

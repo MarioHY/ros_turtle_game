@@ -1,0 +1,8 @@
+prefix=/home/myh/game/devel
+
+Name: game
+Description: Description of game
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

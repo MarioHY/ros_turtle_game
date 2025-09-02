@@ -1,0 +1,7 @@
+# 移动速度
+move_speed: 2
+# 旋转速度
+rotate_speed: 2
+# 队列长度
+queueSize: 10
+
